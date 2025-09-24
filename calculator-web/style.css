@@ -1,0 +1,18 @@
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0f172a;color:#e2e8f0;display:grid;place-items:center}
+.container{width:min(420px,94vw)}
+.title{font-size:clamp(20px,4vw,28px);text-align:center;margin:12px 0 16px;color:#f1f5f9}
+.calc{background:#111827;border-radius:20px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.04)}
+.display{width:100%;height:72px;border:none;border-radius:14px;margin-bottom:12px;background:#0b1220;color:#e5e7eb;font-size:36px;text-align:right;padding:18px 16px;outline:none;box-shadow:inset 0 0 0 1px rgba(148,163,184,.15)}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.key{height:56px;border:none;border-radius:14px;background:#1f2937;color:#e5e7eb;font-size:22px;cursor:pointer;transition:transform .06s ease,box-shadow .06s ease,background .2s}
+.key:hover{background:#263244}
+.key:active{transform:translateY(1px);box-shadow:none}
+.key.op{background:#334155}
+.key.op:hover{background:#3b485a}
+.key.equals{background:#ef4444;color:#fff}
+.key.equals:hover{background:#dc2626}
+.key.muted{background:#0b1220;color:#93a4b6}
+.key.muted:hover{background:#111a2a}
+.key.zero{grid-column:span 2}
+.hint{opacity:.7;text-align:center;margin-top:10px;font-size:12px}
+@media (max-width:420px){.display{height:64px;font-size:30px} .key{height:52px;font-size:20px}}
